@@ -1,0 +1,73 @@
+name: FrogsSMP
+version: 1.0.0
+main: com.frogssmp.plugin.Main
+api-version: '1.21.11'
+author: FrogsSMP
+description: Кастомный SMP-плагин для сервера FrogsSMP
+
+commands:
+  bal:
+    description: Посмотреть свой баланс или баланс игрока
+    aliases: [balance]
+    usage: /bal [игрок]
+  pay:
+    description: Перевести деньги другому игроку
+    usage: /pay <игрок> <сумма>
+  baltop:
+    description: Топ-10 самых богатых игроков сервера
+    usage: /baltop
+  eco:
+    description: Управление балансом игроков
+    permission: frogssmp.admin
+    permission-message: "§cУ вас нет прав для выполнения этой команды."
+    usage: /eco <give|take|set> <игрок> <сумма>
+  sethome:
+    description: Установить точку дома
+    usage: /sethome [название]
+  home:
+    description: Телепортироваться в точку дома
+    usage: /home [название]
+  delhome:
+    description: Удалить точку дома
+    usage: /delhome [название]
+  rtp:
+    description: Случайная телепортация в основном мире
+    usage: /rtp
+  tpa:
+    description: Отправить запрос на телепортацию к игроку
+    usage: /tpa <игрок>
+  tpaccept:
+    description: Принять запрос на телепортацию
+    usage: /tpaccept [игрок]
+  tpdeny:
+    description: Отклонить запрос на телепортацию
+    usage: /tpdeny [игрок]
+  spawn:
+    description: Телепортироваться на спавн
+    usage: /spawn
+  setspawn:
+    description: Установить точку спавна сервера
+    permission: frogssmp.admin
+    permission-message: "§cУ вас нет прав для выполнения этой команды."
+    usage: /setspawn
+  ah:
+    description: Аукцион игроков
+    usage: /ah [sell <цена>]
+  sell:
+    description: Скупщик предметов
+    usage: /sell [hand]
+  shop:
+    description: Магазин сервера
+    usage: /shop
+  msg:
+    description: Отправить личное сообщение игроку
+    aliases: [m, tell]
+    usage: /msg <игрок> <сообщение>
+
+permissions:
+  frogssmp.admin:
+    description: Доступ к административным командам FrogsSMP
+    default: op
+  frogssmp.homes.unlimited:
+    description: Безлимитное количество точек дома
+    default: op
