@@ -1,0 +1,81 @@
+economy:
+  starting-balance: 1000.0
+
+homes:
+  default-limit: 3
+  warmup-seconds: 3
+
+combat:
+  pvp-tag-seconds: 15
+
+rtp:
+  min-radius: 250
+  max-radius: 3500
+  cooldown-seconds: 60
+
+tpa:
+  expire-seconds: 60
+
+mechanics:
+  lilypad-boost: true
+  right-click-harvest: true
+  double-doors: true
+  campfire-heal: true
+  mob-rewards: true
+  ore-rewards: true
+  death-coords: true
+  chat-mentions: true
+
+sell-prices:
+  COBBLESTONE: 1.5
+  STONE: 2.5
+  DEEPSLATE: 2.0
+  COBBLED_DEEPSLATE: 1.5
+  DIRT: 1.0
+  SAND: 2.0
+  GRAVEL: 2.0
+  OAK_LOG: 5.0
+  SPRUCE_LOG: 5.0
+  BIRCH_LOG: 5.0
+  JUNGLE_LOG: 6.0
+  ACACIA_LOG: 6.0
+  DARK_OAK_LOG: 6.0
+  MANGROVE_LOG: 6.0
+  CHERRY_LOG: 7.0
+  WHEAT: 3.0
+  CARROT: 2.5
+  POTATO: 2.5
+  BEETROOT: 3.0
+  SUGAR_CANE: 3.5
+  MELON_SLICE: 2.0
+  PUMPKIN: 5.0
+  CACTUS: 3.0
+  BEEF: 4.0
+  COOKED_BEEF: 7.0
+  PORKCHOP: 4.0
+  COOKED_PORKCHOP: 7.0
+  CHICKEN: 3.0
+  COOKED_CHICKEN: 6.0
+  COAL: 6.0
+  COPPER_INGOT: 8.0
+  IRON_INGOT: 18.0
+  GOLD_INGOT: 28.0
+  REDSTONE: 5.0
+  LAPIS_LAZULI: 7.0
+  QUARTZ: 9.0
+  AMETHYST_SHARD: 14.0
+  EMERALD: 45.0
+  DIAMOND: 120.0
+  NETHERITE_SCRAP: 350.0
+  NETHERITE_INGOT: 1500.0
+  ROTTEN_FLESH: 2.0
+  BONE: 4.0
+  STRING: 4.0
+  GUNPOWDER: 8.0
+  SPIDER_EYE: 5.0
+  ENDER_PEARL: 25.0
+  BLAZE_ROD: 30.0
+  SLIME_BALL: 18.0
+  MAGMA_CREAM: 20.0
+  GHAST_TEAR: 55.0
+  PHANTOM_MEMBRANE: 22.0
